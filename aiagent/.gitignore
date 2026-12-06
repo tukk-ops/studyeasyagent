@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+chroma_db/
+notes/
+exams/
+weak_concepts.json
